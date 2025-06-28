@@ -8,3 +8,5 @@ Welcome to the KyaMovVM.github.io wiki!
 настройка публичных бакетов в объектном хранилище;
 администрирование ресурсов по незащищённому соединению;
 отсутствие сбора и анализа событий безопасности.
+
+https://cybersecurityventures.com/cybercrime-damages-6-trillion-by-2021/
