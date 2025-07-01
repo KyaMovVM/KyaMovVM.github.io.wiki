@@ -57,3 +57,14 @@
 Если хочешь, могу также сделать:
 ✅ диаграмму REST для твоего /api/defect-costs/ и /plot/, показывая как AJAX → API → JSON → Plotly.
 Напиши 👉 давай REST диаграмму. 🚀
+
+⚡ Полезные короткие команды для дебага
+
+# Тест конфигов
+sudo apache2ctl configtest
+
+# Посмотреть виртуалхосты
+sudo apache2ctl -S
+
+# Логи ошибок в реальном времени
+sudo tail -f /var/log/apache2/error.log
